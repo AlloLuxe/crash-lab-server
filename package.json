@@ -1,12 +1,16 @@
-
 {
-  "name": "crash-lab-server",
-  "version": "1.0.0",
+  "name": "crash-lab-backend",
+  "version": "2.0.0",
   "private": true,
+  "description": "Backend temps réel d'une simulation Crash éducative à deux écrans",
   "scripts": {
     "start": "node server.js"
   },
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
+    "cors": "^2.8.5",
     "express": "^4.21.2",
     "socket.io": "^4.8.1"
   }
